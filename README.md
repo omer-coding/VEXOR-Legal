@@ -15,6 +15,6 @@ Need help or have questions?
 
 Join our official support server:
 
-https://discord.gg/3anxfDGfha
+{click here to join our discord server}(https://discord.gg/3anxfDGfha)
 
 © 2026 VEXOR. All rights reserved.
